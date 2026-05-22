@@ -1,0 +1,16 @@
+{
+  "version": "1.2.0",
+  "project": "V0rtexOS",
+  "token_id": "DONGLE-001",
+  "boot_mode": "EROFS_LOCAL",
+  "checksum_sha256": "355E9CCB83176A09CAE05E3E9430918E6C2B16DFA404521D1C3E53C68DCBFA6E",
+  "authorized_devices": ["ESP8266"],
+  "boot_flags": {
+    "prefer_native_loop_mount": true,
+    "proot_fallback": true,
+    "bind_dev": true,
+    "bind_proc": true,
+    "bind_sys": true
+  },
+  "kill_timeout_ms": 4000
+}
